@@ -1,0 +1,40 @@
+.env
+**/.env
+**/.venv/
+**/node_modules/
+**/__pycache__/
+*.py[cod]
+*.db
+frontend/dist/
+*.joblib
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Python generated files
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+
+# Node generated files
+node_modules/
+**/node_modules/
+
+# Local databases
+*.sqlite
+*.sqlite3
+
+# Machine learning artifacts
+*.pkl
+*.pickle
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Exclude older nested project backup
+/Crop-Market-Intelligence/
